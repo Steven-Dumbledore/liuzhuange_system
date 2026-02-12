@@ -1,0 +1,22 @@
+{
+  "name": "liuzhuange-backend",
+  "version": "1.0.0",
+  "description": "流转阁二手书交易系统后端",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "echarts": "^5.6.0",
+    "echarts-gl": "^2.0.9",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.0.2",
+    "mysql2": "^3.6.5",
+    "p-limit": "^7.3.0"
+  }
+}

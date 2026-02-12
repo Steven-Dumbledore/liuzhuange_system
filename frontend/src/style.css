@@ -1,0 +1,122 @@
+:root {
+  font-family: system-ui, "Microsoft YaHei", "PingFang SC", sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+  
+  /* 清新绿色渐变风格变量 */
+  --bg-color: #f0f9f4;
+  --bg-gradient: linear-gradient(135deg, #e6f7ef 0%, #d1f2e1 100%);
+  --panel-bg: rgba(255, 255, 255, 0.7);
+  --primary-color: #2fb37d;
+  --primary-light: #48c993;
+  --primary-dark: #248a60;
+  --text-main: #2c3e50;
+  --text-soft: #5e7d75;
+  --card-shadow: 0 8px 32px rgba(47, 179, 125, 0.08);
+  --border-radius: 16px;
+  --glass-border: 1px solid rgba(255, 255, 255, 0.4);
+  
+  color: var(--text-main);
+  background: var(--bg-gradient);
+  background-attachment: fixed;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+#app {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  color: var(--primary-color);
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+a:hover {
+  color: var(--primary-dark);
+}
+
+input, select, textarea {
+  font-family: inherit;
+  border: 1.5px solid rgba(47, 179, 125, 0.15);
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(4px);
+  color: var(--text-main);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+input:focus, select:focus, textarea:focus {
+  background: rgba(255, 255, 255, 0.9);
+  border-color: var(--primary-color);
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(47, 179, 125, 0.12);
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--primary-color), var(--primary-light));
+  color: white;
+  padding: 0.8rem 1.5rem;
+  border-radius: 12px;
+  font-weight: 700;
+  box-shadow: 0 6px 20px rgba(47, 179, 125, 0.2);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(47, 179, 125, 0.3);
+}
+
+.btn-secondary {
+  background: white;
+  border: 1px solid rgba(47, 179, 125, 0.2);
+  color: var(--primary-dark);
+  padding: 0.8rem 1.5rem;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.btn-secondary:hover {
+  background: rgba(47, 179, 125, 0.05);
+  border-color: var(--primary-color);
+}
+
+
+/* 现代质感全局样式 */
+.glass-panel {
+  background: var(--panel-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: var(--glass-border);
+  border-radius: var(--border-radius);
+  box-shadow: var(--card-shadow);
+}
+
